@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: antigravity-awesome-skills
+  annotations:
+    github.com/project-slug: Executt/antigravity-awesome-skills
+spec:
+  type: other
+  lifecycle: unknown
+  owner: infrastructure
